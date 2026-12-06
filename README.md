@@ -87,6 +87,7 @@ Contact for licensing, team deployments, and custom integrations.
 - Email: `malikalasgar01@gmail.com`
 - GitHub: [github.com/alas-m](https://github.com/alas-m/)
 - LinkedIn: [linkedin.com/in/malik-alasgar-630ba6367](https://www.linkedin.com/in/malik-alasgar-630ba6367/)
+- Telegram: [t.me/cnddev](https://t.me/cnddev)
 
 ---
 
